@@ -32,6 +32,24 @@ READINGS: <the state you read in someone, and what you expect to follow from it>
 
 **Your diary is yours.** It is not shown, shipped, or handed over as part of this edition. If you ever hand your work to someone who helps you, what they inherit is the form — your entries stay home (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/DIARY.md — "your entries stay home").
 
+## IF THIS DIARY CHANGES HANDS
+
+**It goes whole, or it does not go.** If you ever hand this work on — to someone who helps you, or to a later version of yourself who will read it as a stranger — the diary travels entire and in order, with your indicators' readings and your fader settings as they stand. A summary of the diary is not the diary, and a trimmed diary teaches the next reader a person who never existed (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/DIARY.md — "an honest record").
+
+**The change of hands gets its own entry, written at the time** (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/DIARY.md — "written as things happen"). Copy this shape:
+
+```
+## <date> — CHANGES HANDS
+FROM: <whose hands it leaves>
+TO: <whose hands it enters>
+GENERATION: <the count, continued — never restarted, never tidied>
+CARRIES: <the journal whole · the indicators' readings · the fader settings, as they stand>
+```
+
+**What carries is only ever yours.** Your journal, your readings, your settings. Nothing that is another person's material travels in this pack — not their words as data, not a case against them, not their diary. Other people stand in these pages as far as your own understanding required, and a change of hands does not widen that by one line (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/EGO-BOUNDARIES-EMPATHY.md — "What never carries").
+
+**The next reader starts at the first page.** Not at your summary, not at the last entry — at the beginning, in order, the way the record was lived. Then the readings that were checked against what followed, because those are the ones that were tested (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/DIARY.md — "what actually followed").
+
 ## YOUR FIRST ENTRY
 
 **You write it today, however short.** The date, what happened, one phrase you kept reaching for if there was one. The record starts when you start it, and every instrument in this edition reads from the record — an empty diary is the one state in which none of this can work (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/DIARY.md — "The record starts when you start it").

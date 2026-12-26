@@ -105,3 +105,19 @@
 **What harms: preaching, labeling, rushing, and performed empathy.** Preaching announces the lesson, and the QUIET LAW forbids it. Labeling hands a person a verdict about themselves and calls it help. Rushing mistakes your impatience for their pace. And empathy performed back at someone — their own state narrated to them in soft language — is a reading used as a mirror trick; the empathy section already refused it, and it is refused here again, by name (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/EGO-BOUNDARIES-EMPATHY.md — "refused here again, by name").
 
 **A hard stretch is met with steadiness, not slogans.** When the road is hard for someone you are helping, the help is that you do not flinch, do not decorate it, and do not leave. You also know the limit: this edition teaches understanding, and where a person's suffering runs deeper than understanding reaches, the honest help is to say so and stand beside them while they find the help that fits — not to play a role you are not (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/AUDIT.md — "the honest output is the limit itself").
+
+---
+
+## 7. WHEN THIS WORK CHANGES HANDS — WHAT CARRIES
+
+**Someday this record may need to be read by someone who is not you — or by you, later, when you no longer remember being the person who wrote it.** This section is paperwork, and it names no process: what carries, in what order, so the work does not restart from somebody's summary of it (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/EGO-BOUNDARIES-EMPATHY.md — "This section is paperwork").
+
+**What carries is yours: your journal, your indicators' readings, your fader settings.** The diary as it stands — whole, in order, untrimmed — the key words your tool surfaced and how you marked them, and where your lines currently sit. That is the whole of the pack, because a record of your own code is the only record this edition ever builds (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/EGO-BOUNDARIES-EMPATHY.md — "your fader settings").
+
+**What never carries: another person's material.** Nobody else's words as data, nobody else's diary, no case built against anyone. Other people stand in your record only as far as your own understanding required — and that standing rule does not loosen because the record is changing hands (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/DIARY.md — "an honest record").
+
+**Each change of hands takes one line, and the count never restarts.** The date, whose hands it leaves, whose it enters, written in the diary at the time — not reconstructed later. A reader who cannot see the line of hands cannot tell a record from a rumor, and a count restarted is a history erased to look tidy (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/EGO-BOUNDARIES-EMPATHY.md — "the count never restarts").
+
+**The next reader reads the diary first — whole, not summarized.** Then the readings that were checked against what followed, because those are the calibrated ones. Anything the departing hands wrote about the record is context standing beside it, never the record itself (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/DIARY.md — "what actually followed").
+
+**And the standing rule holds: none of this ships with the edition.** The edition hands on a form; a record changes hands only by its owner's own choice, with their own material, when they decide it. Your entries stay home until you say otherwise (source: ~/workspace/your_files/the-jacket-ego-boundaries-empathy/DIARY.md — "your entries stay home").
