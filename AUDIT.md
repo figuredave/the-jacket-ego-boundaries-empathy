@@ -166,3 +166,240 @@ not announce itself — is consistent with the oldest record
 read for this audit and with the newest. The core was shaped
 by this audit and cites it; nothing in the core contradicts a
 finding above.
+
+---
+
+# ADDENDUM — JUNG AND MACHIAVELLI (v2, 2026-12-26)
+
+*Added on the author's order (2026-12-26 14:36: "needs to
+understand Carl Jung and Machiavelli"). The v1 edition stands
+preserved in the Recycling Bin (bin-0181) before this edit.
+Same discipline as the audit above: the two read at their
+texts, agreements stated, what is his re-tested against them,
+differences in the open.*
+
+## SOURCES READ
+
+**Jung.** *Aion* (1951), "The Shadow" chapter: the shadow as
+"a moral problem that challenges the whole ego-personality,
+for no one can become conscious of the shadow without
+considerable moral effort" (CW 9ii, §14); projection —
+"Projections change the world into the replica of one's own unknown face" (§17); the rule that an inner situation not
+made conscious "happens outside, as fate" (§126). "The
+Philosophical Tree" (1945): "One does not become enlightened
+by imagining figures of light, but by making the darkness
+conscious" (CW 13, §335). *Memories, Dreams, Reflections*
+(1962), "Travels": "Everything that irritates us about others
+can lead us to an understanding of ourselves" (p. 246). The
+persona: "a complicated system of relations between
+individual consciousness and society, fittingly enough a kind
+of mask, designed on the one hand to make a definite
+impression upon others, and, on the other, to conceal the true nature of the individual" (*Two Essays on Analytical
+Psychology*, CW 7, §305) — and its danger, identification
+with the persona, in which a person comes to believe they are
+what they pretend to be (§306). The shadow defined in the
+same work as "the 'negative' side of the personality, the sum
+of all those unpleasant qualities we like to hide" (§103,
+n. 5). Ego against Self: "The self is not only the centre,
+but also the whole circumference which embraces both
+conscious and unconscious; it is the centre of this totality,
+just as the ego is the centre of consciousness" (*Psychology
+and Alchemy*, CW 12, §44). Individuation: "Individuation
+does not shut one out from the world, but gathers the world to itself" (CW 8, §432); and the evasion it answers: "People
+will do anything, no matter how absurd, in order to avoid
+facing their own souls" (CW 12, §126).
+
+**Machiavelli.** *The Prince* (Marriott translation), read at
+the chapters that carry his method. Chapter XV, the effectual
+truth: "it appears to me more appropriate to follow up the real truth of the matter than the imagination of it," because
+"how one lives is so far distant from how one ought to live."
+Chapter XVII, men as they act: "they are ungrateful, fickle,
+false, cowardly, covetous," love "preserved by the link of
+obligation which, owing to the baseness of men, is broken at
+every opportunity for their advantage," and the conclusion
+that "it is much safer to be feared than loved, when, of the
+two, either must be dispensed with." Chapter XVIII,
+appearances: "men judge generally more by the eye than by the
+hand, because it belongs to everybody to see you, to few to
+come in touch with you. Every one sees what you appear to be,
+few really know what you are." Chapter XXV, fortune and
+virtù: "Fortune is the arbiter of one-half of our actions,
+but that she still leaves us to direct the other half, or
+perhaps a little less" — and the river: fortune floods where
+men have not, "when the weather becomes fair," made
+"provision, both with defences and barriers." *Discourses on
+Livy*, Book I, chapter 3 (Detmold translation): whoever
+orders laws must "presuppose that all men are bad and that
+they will use their malignity of mind every time they have
+the opportunity"; a hidden pattern is discovered by "time,
+which is said to be the father of every truth"; and "men
+never act well except through necessity."
+
+## WHERE THEY AGREE WITH THE TEACHING
+
+**Projection is the ego's relocation, and Jung developed it
+past Anna Freud's catalogue.** The v1 audit recorded
+projection as a defense mechanism (1936). Jung makes it the
+center of his account of how people misread each other: the
+disowned material is met outside, in another person, and the
+meeting feels like knowledge of them. The teaching's ego
+section — the problem stays yours; only the address changes —
+is Jung's mechanism stated in the teaching's words. Agreement,
+and a deepening: Jung adds the receiving instrument, the
+irritation rule of *Memories, Dreams, Reflections*. A reaction
+out of proportion to its occasion can lead us to an
+understanding of ourselves; it is an indicator read from the
+other side.
+
+**Not running is also Jung's shape, and Machiavelli's.**
+Jung: people will do anything, no matter how absurd, to avoid
+facing their own souls — and the way is by making the
+darkness conscious, not by imagining figures of light.
+Machiavelli, in his own register: fortune "shows her power
+where valour has not prepared to resist her" — the dikes are
+built in fair weather, before the flood, or not at all. The
+teaching's path — stay, face, maintain the line before it is
+tested — stands in both. Agreement.
+
+**Read what is done, not what ought to be done.** The
+effectual truth is the empathy section's accuracy discipline
+in political dress: a person is read by their acts across
+time, not by their professions in the moment. The Discourses
+give the diary's checking rule its oldest statement here:
+time, the father of every truth, discovers what was hidden —
+a reading earns its standing by surviving outcomes, which is
+what the diary is for. Agreement.
+
+**The face shown to the world is a real structure, managed
+or not.** Jung's persona is a boundary worn facing society:
+built to impress and to conceal, necessary, and dangerous
+only when mistaken for the self. The teaching's boundary
+section — you learn your lines from what crosses them, and
+you set them — gains its worn case. Agreement on the
+structure; the teaching's handling of it is assessed below.
+
+**Virtù and fortuna divide the world the way the teaching
+divides the work.** Half of what happens is weather. The
+other half — your own code, your own lines, your preparation
+in fair weather — is yours to govern. Machiavelli's prince
+who relies entirely on fortune "is lost when it changes"; the
+teaching's wearer who reads only other people's crossings and
+never their own is in the same position. Agreement on the
+division of labor.
+
+## WHAT IS HIS OWN — RE-TESTED AGAINST THE TWO
+
+**The key-indicator discipline stands his own, with Jung now
+its nearest kin.** The irritation rule is the closest any
+source has come: a strong reaction to another person points
+inward. But Jung's instrument is the reaction, read case by
+case, in a consulting room. The teaching's instrument is
+different in kind: your own repeated negative key words,
+counted in your own journal, classed only when they repeat
+*and block*, placed on a spectrum. No text of Jung's counts
+words; no text of Machiavelli's reads the reader's own speech
+at all. Jung explains *why* a repeated word points inward —
+it is the shadow's pressure finding an exit — without
+containing the instrument. The discipline stands his, with
+the nearest-kin entry updated from v1's clinical verbal
+behavior to Jung's projection.
+
+**Boundaries as faders stands his own; Jung adds a relative,
+not the model.** The persona has a fit — too tight, and the
+ego is driven into identification with the persona; the
+excellence of the mask is compensated by the private life
+behind it. That is a worn boundary with degrees, and it is
+kin. But the persona is one face, worn for society. The
+teaching's faders run on every boundary — per person, per
+situation, set and reset by the owner — and no source here
+states that model. Hartmann (v1) remains nearest for the
+dimension; Jung is nearest for the worn case. The model
+stands his.
+
+**The circuit stands his own.** Jung supplies two of its
+links separately — projection (empathy's readings show you
+your ego) and the persona (a boundary you wear) — and
+Machiavelli supplies the cold reading. Neither states the
+three as one instrument, run on yourself first, each keeping
+the others honest. The circuit as a circuit is the teaching's
+construction, confirmed by the absence in two literatures
+that between them cover most of its parts.
+
+**"Information before offense" stands his own, with a cousin
+on each shelf.** Machiavelli reads a crossing for what it
+gives the reader of it — advantage, warning, a map of the
+other's humors. Jung reads irritation as self-knowledge. The
+teaching's specific move — read the repeated crossing as data
+about *the boundary itself* first, before the crosser and
+before the offense — is in neither. It stands as his framing,
+now with its two cousins named.
+
+## WHERE THEY DIFFER — STATED, NEVER SMOOTHED
+
+**Jung's destination is larger than the teaching's.** The
+Self, in Jung, is a totality — centre and circumference,
+conscious and unconscious — and individuation moves toward
+wholeness around it, with a weight Jung himself treated as
+religious. The teaching claims no totality and no centre
+beyond your own code read plainly; its "leaving your ego"
+means setting down defenses, and it promises no wholeness at
+the end of the road. This edition takes Jung's map of the
+road's first country — meet the shadow, do not mistake the
+mask — and does not import his destination. The difference
+stands, and the core's path section names individuation as a
+map, not as the road's name or its promised end.
+
+**Machiavelli's aim is power; the edition refuses his
+license.** *The Prince* is ruler-craft: men are read
+accurately *in order to be governed*, and chapter XVIII
+advises appearing faithful, merciful, and religious while
+being ready to be otherwise. The reading is taken; the
+license is refused, in the teaching's own terms: understanding
+is offered, never imposed, and nobody is a means. The line is
+drawn in the core's empathy section, explicitly: the moment a
+reading of someone's motives becomes a handle for moving
+them, the instrument has been put down and a weapon picked
+up. Machiavelli would not recognize the refusal as his; it is
+the teaching's, and it governs this edition.
+
+**Machiavelli's presupposition is not a reading of a
+person.** "Presuppose that all men are bad" is a founder's
+design assumption — a worst case adopted so laws hold even
+when men are at their worst. Read as a way to look at the
+person in front of you, it would fail this edition's own
+empathy discipline and run straight into Jung's warning: a
+standing presupposition of badness is itself a candidate
+projection, a face of one's own unknown material worn by
+everyone else. The two new sources disagree with each other's
+lazy use, and the edition sides with the discipline: design
+for the worst in systems if you must; read the actual person
+by their actual crossings. The tension stands in the open.
+
+**Fear is a description here, never a prescription.**
+Chapter XVII's conclusion — safer to be feared than loved —
+is, as description, a hard observation about how obligation
+breaks under advantage, and the empathy section can use it as
+one. As prescription it is refused: the helping law forbids
+governing a person by fear, because fear is imposition, and
+help in this edition is offered or it is not help. The audit
+records both halves: the observation stands in the text; the
+prescription does not enter the core as advice to anyone.
+
+## THE ADDENDUM'S VERDICT ON THE EXTENDED CORE
+
+The core gains four things the reading earned: the shadow,
+as the ego section's missing half — the indicators point at
+disowned material, and Jung is cited for the mechanism and the
+moral effort it costs; the persona, in the boundaries
+teaching — the mask is a boundary you wear, and the work is
+knowing which face is yours; Machiavelli, in the empathy
+teaching, as its cold half — the effectual truth, the check
+of time, the warning about surfaces — with the line against
+using a reading drawn in the same section; and individuation,
+in the path section, named as the road's oldest modern map,
+under the Quiet Law: named as a map in the edition's design
+register, never announced at the wearer, and carrying no
+promise of transformation. What the reading did not earn, it
+did not add: no archetypes, no collective unconscious, no
+ruler-craft. The extended core contradicts no finding above
+or in the v1 audit.
